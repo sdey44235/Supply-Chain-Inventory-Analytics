@@ -1,4 +1,4 @@
-# Supply-Chain-Inventory-Analytics
+# Supply-Chain & Inventory-Analytics
 An interactive Power BI dashboard for analyzing supply chain operations, inventory performance, stockouts, Order distribution and delivery efficiency.
 
 #Dashboard Preview:
